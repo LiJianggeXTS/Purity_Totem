@@ -1,0 +1,2 @@
+# minecraft-totem-resourcespacks
+一个Minecraft玩家玩偶图腾材质包，喜欢的给个star，开发者在中国，工作原因更新较缓，争取做出最优质的图腾材质包而不是使用模组替代
