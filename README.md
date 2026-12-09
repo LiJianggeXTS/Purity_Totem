@@ -22,7 +22,7 @@
 
 ### 使用方法 -必看！！！
 材质包 'assets/minecraft/textures/doll' 目录，
-找到名称包括文件后缀名为 'playerskin.png' 的文件，准备好自己的皮肤文件，将其改名为和源文件同名的文件 " 'playerskin.png' "替换压缩包里的文件，保存退出。然后将你的这个改好的压缩包拖入游戏资源包窗口等待加载即可使用，如有bug发现请及时上报，我们会将你的名字加入鸣谢清单，但不是特别鸣谢中，谢谢！
+找到名称包括文件后缀名为 'steve.png/alex.png' 的文件，准备好自己的皮肤文件，将其改名为和源文件同名的文件 " 'steve.png/alex.png' "替换压缩包里的文件，保存退出。然后将你的这个改好的压缩包拖入游戏资源包窗口等待加载即可使用，如有bug发现请及时上报，我们会将你的名字加入鸣谢清单，但不是特别鸣谢中，谢谢！
 
 
 ### Test only supports Minecraft 1.16+! 
@@ -48,4 +48,4 @@ To cater to players in other areas
 # 【The Personal Space of the Wise One - Bilibili】 https://b23.tv/H1e26YK
 
 ### How to use - Must read!!!
-In the resource pack 'assets/minecraft/textures' directory, find the file with the name including the file extension 'playerskin.png'. Prepare your own skin file, rename it to the same name as the original file 'playerskin.png', replace the file in the zip, save and exit. Then drag your modified zip into the game resource pack window and wait for it to load. If you find any bugs, please report them promptly. We will add your name to the acknowledgment list, but not in the special thanks section, thanks!
+In the resource pack 'assets/minecraft/textures' directory, find the file with the name including the file extension 'steve.png/alex.png'. Prepare your own skin file, rename it to the same name as the original file 'steve.png/alex.png', replace the file in the zip, save and exit. Then drag your modified zip into the game resource pack window and wait for it to load. If you find any bugs, please report them promptly. We will add your name to the acknowledgment list, but not in the special thanks section, thanks!
